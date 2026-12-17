@@ -26,6 +26,20 @@ Pencils and stomps beat a boss. Paint and glitter color it in until it becomes y
 
 Progress and stars save in the browser. Shift+U on the map unlocks everything.
 
+## Beta World and the Beta Lab
+
+Beat the Giant Mug of Coffee to open **Beta World**: six experiment levels for new platforms
+(moving up and down, moving side to side, falling after a second, rips in the page that come and go,
+and scribble blocks that erase when you stand on them).
+
+The **Beta Lab** button on the map (L key, or Y on a controller) toggles experiments for the whole game:
+
+- **3 lives**: lose them all and you restart that kingdom (saved progress stays)
+- **Limited ink**: weapons run out; ink bottles and checkpoints refill
+- **Star gates**: each kingdom needs half the stars of the one before
+- **Achievements**: badges for no deaths, every friend, every star
+- **New platforms everywhere**: Beta World platforms show up in the five kingdoms
+
 ## Customizer
 
 Shape (humanoid, stick figure, dog), color, face, name, and weapon (pencil, paint brush, glitter).
